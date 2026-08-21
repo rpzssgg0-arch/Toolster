@@ -1,0 +1,6 @@
+{
+  "name": "OmniToolbox",
+  "description": "Aplikasi serbaguna dengan 100+ tools cerdas: kalkulator, konversi unit, teks & kode, waktu, sains & matematika, utility, kesehatan, visual & generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
